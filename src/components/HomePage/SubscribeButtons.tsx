@@ -17,6 +17,11 @@ const subscribeLinks = [
     icon: 'spotify-icon.png',
   },
   {
+    href: 'https://www.youtube.com/@techwriterkoduje',
+    label: 'YouTube',
+    icon: 'youtube-icon.png',
+  },
+  {
     href: 'https://player.fm/series/tech-writer-koduje',
     label: 'Player.fm',
     icon: 'player-fm-icon.png',
