@@ -43,6 +43,11 @@ const shoutOutLinks: ShoutOutLink[] = [
     label: 'Hakersi',
     href: 'https://hakersi.pl/',
   },
+  {
+    img: 'coffeece-logo.png',
+    label: 'Coffeece',
+    href: 'https://www.instagram.com/coffeece_krk/',
+  },
 ];
 
 export default function ShoutOuts() {
